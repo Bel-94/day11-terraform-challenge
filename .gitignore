@@ -1,0 +1,48 @@
+# Local .terraform directories
+**/.terraform/*
+
+# Terraform state files
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+
+# Terraform lock file
+.terraform.lock.hcl
+
+# Terraform variable files (may contain secrets)
+*.tfvars
+*.tfvars.json
+
+# Terraform crash logs
+crash.log
+crash.*.log
+
+# Terraform override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Terraform plan files
+*.tfplan
+
+# AWS credentials
+.aws/credentials
+.aws/config
+
+# Environment variable files
+.env
+.env.*
+
+# SSH keys
+*.pem
+*.key
+*.pub
+id_rsa
+id_rsa.*
+
+# Secrets and certificates
+*.p12
+*.pfx
+*.crt
+*.cer
